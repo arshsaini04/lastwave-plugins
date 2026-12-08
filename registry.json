@@ -949,6 +949,63 @@
       "commit": "662f9a9dd14dab4017948ef5f724ad9ea631578f",
       "subpath": "",
       "stars": 0
+    },
+    {
+      "id": "atelier",
+      "name": "Atelier",
+      "type": "theme",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "3.0.0",
+      "author": {
+        "name": "Arshpreet Singh",
+        "github": "arshsaini04"
+      },
+      "description": "Minimalist Swiss listening-room theme with architectural hairlines, tabular precision, Braun vermilion accents, and balanced Carbon (Dark) and Paper (Light) modes.",
+      "tags": [
+        "minimal",
+        "swiss",
+        "clean",
+        "dark",
+        "light",
+        "editorial",
+        "accessible",
+        "modern"
+      ],
+      "previews": [],
+      "swatch": [
+        "#0d0e10",
+        "#141518",
+        "#ef633c"
+      ],
+      "variants": [
+        {
+          "id": "carbon",
+          "name": "Carbon (Dark)",
+          "swatch": [
+            "#0d0e10",
+            "#141518",
+            "#ef633c"
+          ]
+        },
+        {
+          "id": "paper",
+          "name": "Paper (Light)",
+          "swatch": [
+            "#f5f4f0",
+            "#ffffff",
+            "#c63d17"
+          ]
+        }
+      ],
+      "updatedAt": "2026-12-08",
+      "featured": false,
+      "staffPick": false,
+      "stars": 0,
+      "source": "official",
+      "path": "themes/atelier",
+      "entry": "theme.css",
+      "script": "theme.js"
     }
   ]
 }
